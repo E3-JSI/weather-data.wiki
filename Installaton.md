@@ -165,7 +165,7 @@ Run the example:
 ```
 (weather-env) ~/weather/weather-data$ python example.py
 ```
-_Note that virtual enviroment **weather-env** has to be **activated**!_
+_Note that virtual enviroment **weather-env** has to be **activated** and you need to have **.ecmwfapirc** stored in home directory!_
 
 
 
