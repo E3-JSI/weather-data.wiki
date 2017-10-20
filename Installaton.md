@@ -134,6 +134,7 @@ store it at ~/weather/pygrib-master.zip
 (weather-env) ~/weather/$ unzip pygrib-master.zip
 ```
 Open file _~/weather/pygrib-master/setup.cfg.template_ and set **grib_api_dir** to **absolute path** of grib api directory -> _grib_api_dir=/home/user/weather/grib_api_
+
 Rename _~/weather/pygrib-master/setup.cfg.template_ to _~/weather/pygrib-master/setup.cfg_
 
 Now we can build and install pygrib:
@@ -153,6 +154,19 @@ Check the installation with:
 ***Test Failed*** 8 failures.
 using GRIB API version 1.24.0
 ```
+### Weather library
+Download the code from [git repository](https://github.com/JozefStefanInstitute/weather-data) as zip file and store it at ~/weather/weather-data-master.zip
+```
+(weather-env) ~/weather/$ unzip weather-data-master.zip
+(weather-env) ~/weather/$ cd weather-data
+(weather-env) ~/weather/weather-data$ python setup.py install
+```
+Run the example:
+```
+(weather-env) ~/weather/weather-data$ python example.py
+```
+_Note that virtual enviroment **weather-env** has to be **activated**!_
+
 
 
 
