@@ -3,7 +3,7 @@ Weather library requires the following modules:
 * [ecmwf-api](https://software.ecmwf.int/wiki/display/WEBAPI/Accessing+ECMWF+data+servers+in+batch) for querying the MARS dataset
 * [pygrib](https://github.com/pzajec/pygrib) for reading and manipulating GRIB files
 
-Library is implemented in Python and it requires the newest version of Python 2 together with the numpy package.
+Library is implemented in Python and it requires the newest version of Python 2 together with the **numpy** package.
 
 # Installation
 
@@ -41,7 +41,7 @@ Install numpy and ecmwf-api:
 (weather-env) ~/weather$ pip install numpy 
 (weather-env) ~/weather$ pip install https://software.ecmwf.int/wiki/download/attachments/56664858/ecmwf-api-client-python.tgz
 ```
-Now we are set for accessing the MARS dataset through **weather.WeatherApi** interface - from downloading GRIB files. We need to install pygrib along with its dependencies to be able to read the data from the GRIB file using
+Now we are set for accessing the MARS dataset through **weather.WeatherApi** interface - for downloading GRIB files. We need to install pygrib along with its dependencies to be able to read the data from the GRIB file using
 **weather.WeatherExtractor** interface.
 
 #### matplotlib and basemap
@@ -75,7 +75,7 @@ Check if installation was successful:
 (weather-env) ~/weather/basemap-1.1.0/examples$ python simpletest.py
 ```  
 #### GRIB API
-The next step in installation of [GRIB API](https://software.ecmwf.int/wiki/display/GRIB/Home), installation guide available [here](https://software.ecmwf.int/wiki/display/GRIB/GRIB+API+CMake+installation):
+The next step is installation of [GRIB API](https://software.ecmwf.int/wiki/display/GRIB/Home). Installation guide is available [here](https://software.ecmwf.int/wiki/display/GRIB/GRIB+API+CMake+installation):
 ```
 (weather-env) ~/weather$ mkdir tmp; cd tmp
 (weather-env) ~/weather/tmp$ wget -O grib_api-source.tar.gz https://software.ecmwf.int/wiki/download/attachments/3473437/grib_api-1.24.0-Source.tar.gz?api=v2
@@ -98,7 +98,7 @@ Call Stack (most recent call first):
 
 -- Configuring incomplete, errors occurred!
 ```
-remove the following lines from **_~/weather/tmp/grib_api-1.24.0-Source/CMakeLists.txt_** to disable Fortran features:
+remove the following lines from **_~/weather/tmp/grib_api-1.24.0-Source/CMakeLists.txt_** to disable **Fortran features**:
 ```
 ecbuild_add_option( FEATURE FORTRAN
     DESCRIPTION "build the GRIB_API Fortran interface"
@@ -123,7 +123,7 @@ And finally run:
 ```
 (weather-env) ~/weather/tmp/build$ make; ctest; make install
 ```
-If everything went fine **GRIB API** is installed at **_~/weather/grib_api/_**
+If everything went fine **GRIB API** is installed in **_~/weather/grib_api/_**
 
 #### pygrib
 Detailed instructions for pygrib installation can be found [here](https://jswhit.github.io/pygrib/docs/index.html)
