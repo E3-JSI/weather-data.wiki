@@ -18,4 +18,4 @@ Usage of the library can be split into two main operations:
 
 ## Example
 
-See an example of use [[here|Example]].
+See an example of use in [example.py](https://github.com/JozefStefanInstitute/weather-data/blob/master/example.py).
