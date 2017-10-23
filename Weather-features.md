@@ -16,5 +16,3 @@ The API downloads the following weather features:
 | 2 metre temperature                                 | K | 2t | Temperature 2 m above the ground |
 | Total precipitation                                 | m | tp | Height of water in one m^2 from percipitation. Convective precipitation + stratiform precipitation (CP +LSP). Accumulated field. |
 | Pracipitytion type                                  | code table (see description) | ptype | Describes the type of precipitation at the surface at the validity time. A precipitation type is assigned wherever there is a non-zero value of precipitation in the model output field (however small). The precipitation type should be used together with the precipitation rate to provide, for example, indication of potential freezing rain events. Precipitation type (0-8) uses WMO Code Table 4.201 Values of ptype defined in the IFS: 0 = No precipitation, 1 = Rain, 3 = Freezing rain (i.e. supercooled), 5 = Snow, 6 = Wet snow (i.e. starting to melt), 7 = Mixture of rain and snow, 8 = Ice pellets |
-
-[1] m of water equivalent
