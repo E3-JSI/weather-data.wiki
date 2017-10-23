@@ -98,7 +98,7 @@ Call Stack (most recent call first):
 
 -- Configuring incomplete, errors occurred!
 ```
-remove the following lines from **_~/weather/tmp/grib_api-1.24.0-Source/CMakeLists.txt_** to disable **Fortran features**:
+**REMOVE** the following lines from **_~/weather/tmp/grib_api-1.24.0-Source/CMakeLists.txt_** to disable **Fortran features**:
 ```
 ecbuild_add_option( FEATURE FORTRAN
     DESCRIPTION "build the GRIB_API Fortran interface"
