@@ -1,4 +1,4 @@
-# Weather features
+## ECMWF Weather features
 
 The API downloads the following weather features:
 
@@ -27,3 +27,16 @@ In the data loading step (using ***WeatherExtractor***) the following parameters
 
 ### NOTE:
 Explanation of ***accumulated*** and ***instantaneous*** parameters can be found [here](https://software.ecmwf.int/wiki/pages/viewpage.action?pageId=56658233)
+
+## OWM Weather features
+Example of the data can be found [here](https://openweathermap.org/forecast5).
+
+| name | unit | short name | description |
+|---|---|---|---|
+| Temperature | K | 2t | Temperature  2m above the ground |
+| Snowfall | sf | Snow volume for last 3 hours |
+| Surface pressure | Pa | sp | Atmospheric pressure on the ground level |
+| Total cloud cover | (0 - 1) | tcc | Cloudiness, % |
+| Rain | m | tp | Rain volume for last 3 hours ***Accumulated from the beginning of the forecast.*** |
+| Wind speed| m/s | ws | Wind speed  |
+
