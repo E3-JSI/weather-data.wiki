@@ -36,7 +36,7 @@ Example of the data can be found [here](https://openweathermap.org/forecast5).
 | Temperature | K | 2t | Temperature  2m above the ground |
 | Snowfall | sf | Snow volume for last 3 hours |
 | Surface pressure | Pa | sp | Atmospheric pressure on the ground level |
-| Total cloud cover | (0 - 1) | tcc | Cloudiness, % |
+| Total cloud cover | (0 - 1) | tcc | Cloudiness |
 | Rain | m | tp | Rain volume for last 3 hours ***Accumulated from the beginning of the forecast.*** |
 | Wind speed| m/s | ws | Wind speed  |
 
