@@ -6,7 +6,7 @@ The archive contains petabytes of operational and research data - meaning it has
 
 ## Installation
 
-See details on the [[Installation|Installaton]] page.
+See details on the [[Installation|Installation]] page.
 
 ## Workflow
 
